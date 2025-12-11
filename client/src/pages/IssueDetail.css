@@ -1,0 +1,248 @@
+.issue-detail {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 32px 18px 48px;
+}
+
+.issue-detail-container {
+  background: var(--surface);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 24px;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+}
+
+.back-button {
+  margin-bottom: 12px;
+}
+
+.issue-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.issue-header h1 {
+  color: var(--text);
+  margin: 0;
+  font-size: 1.8rem;
+  flex: 1;
+  min-width: 240px;
+}
+
+.issue-meta {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.status-badge,
+.priority-badge {
+  color: white;
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.error-message {
+  background-color: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  color: #b91c1c;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+.issue-content {
+  display: grid;
+  gap: 18px;
+}
+
+.issue-main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.issue-section {
+  background: var(--surface-muted);
+  padding: 16px;
+  border-radius: 12px;
+  border-left: 5px solid var(--primary);
+}
+
+.issue-section h3 {
+  color: var(--text);
+  margin: 0 0 8px 0;
+  font-size: 1.05rem;
+}
+
+.issue-section p {
+  color: var(--text);
+  margin: 6px 0;
+  line-height: 1.6;
+}
+
+.issue-section strong {
+  color: var(--text);
+}
+
+.status-update {
+  border-left-color: #f59e0b;
+}
+
+.status-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.status-buttons .btn {
+  background-color: var(--surface);
+  color: var(--text);
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.status-buttons .btn.active {
+  background-color: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.comments-section {
+  margin-top: 10px;
+}
+
+.comments-section h3 {
+  color: var(--text);
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.comment {
+  background: var(--surface);
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: var(--shadow);
+}
+
+.comment-owner {
+  border-right: 6px solid #2563eb;
+}
+
+.comment-tenant {
+  border-right: 6px solid #16a34a;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.comment-header strong {
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.comment-role {
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.comment-date {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.comment-text {
+  color: var(--text);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.no-comments {
+  color: var(--muted);
+  text-align: center;
+  padding: 20px;
+  background: var(--surface-muted);
+  border-radius: 12px;
+  border: 1px dashed var(--border);
+  margin-bottom: 16px;
+}
+
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--surface-muted);
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.comment-form textarea {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  resize: vertical;
+  color: var(--text);
+  background: #fff;
+}
+
+.comment-form textarea::placeholder {
+  color: var(--muted);
+}
+
+.comment-form .btn {
+  align-self: flex-start;
+}
+
+@media (max-width: 768px) {
+  .issue-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .issue-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .issue-meta {
+    width: 100%;
+  }
+
+  .status-buttons {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .comment-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

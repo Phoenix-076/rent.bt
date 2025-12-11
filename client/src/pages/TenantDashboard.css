@@ -1,0 +1,372 @@
+.tenant-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 18px 48px;
+}
+
+.tenant-dashboard h2 {
+  color: var(--text);
+  margin-bottom: 18px;
+  font-size: 2rem;
+}
+
+.tabs {
+  display: inline-flex;
+  gap: 10px;
+  padding: 6px;
+  background: var(--surface);
+  border-radius: 14px;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  background: transparent;
+  border: none;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  color: var(--muted);
+  border-radius: 10px;
+  font-weight: 700;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.1s ease;
+}
+
+.tab-btn.active {
+  color: #fff;
+  background: linear-gradient(135deg, var(--primary), #22c1e7);
+  transform: translateY(-1px);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  gap: 12px;
+}
+
+.section-header h3 {
+  color: var(--text);
+  margin: 0;
+}
+
+.applications-list,
+.issues-list,
+.evictions-list,
+.notifications-list {
+  display: grid;
+  gap: 14px;
+}
+
+.application-item,
+.issue-item,
+.eviction-card,
+.notification-card {
+  background: var(--surface);
+  padding: 18px;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+}
+
+.app-info h4,
+.issue-info h4,
+.notification-content h4 {
+  color: var(--text);
+  margin: 0 0 6px 0;
+  font-size: 1.1rem;
+}
+
+.address,
+.rent,
+.date,
+.property,
+.description,
+.resolved-date {
+  color: var(--muted);
+  margin: 4px 0;
+  font-size: 0.95rem;
+}
+
+.status-badge,
+.priority-badge {
+  display: inline-block;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.issue-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.no-data {
+  text-align: center;
+  padding: 26px;
+  color: var(--muted);
+  background: var(--surface);
+  border-radius: 12px;
+  border: 1px dashed var(--border);
+}
+
+.no-data a {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.loading {
+  text-align: center;
+  padding: 26px;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.error {
+  background-color: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  color: #b91c1c;
+  padding: 14px;
+  border-radius: 12px;
+  margin: 14px 0;
+  text-align: center;
+}
+
+.rentals-section {
+  margin-top: 18px;
+}
+
+.rentals-list {
+  display: grid;
+  gap: 14px;
+}
+
+.rental-item {
+  background: var(--surface);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 14px;
+  padding: 18px;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow);
+}
+
+.rental-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+}
+
+.rental-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.rental-header h4 {
+  color: var(--text);
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.rental-badge {
+  background: rgba(22, 163, 74, 0.15);
+  color: #166534;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.rental-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 12px;
+}
+
+.rental-main p,
+.owner-info p {
+  margin: 6px 0;
+  color: var(--muted);
+}
+
+.rental-main .address {
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.rental-main .rent {
+  color: var(--primary-strong);
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.property-details {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.owner-info {
+  background: var(--surface-muted);
+  padding: 12px;
+  border-radius: 12px;
+  border-left: 3px solid var(--primary);
+}
+
+.owner-info p strong {
+  display: block;
+  color: var(--text);
+  margin-top: 8px;
+}
+
+.rental-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-warning {
+  background: linear-gradient(135deg, #f59e0b, #d97706) !important;
+  color: #fff !important;
+}
+
+.eviction-card {
+  align-items: flex-start;
+}
+
+.eviction-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.status-text {
+  color: var(--muted);
+  margin: 4px 0 0 0;
+}
+
+.tenant-dashboard .notifications-section .section-header {
+  margin-bottom: 12px;
+}
+
+.tenant-dashboard .notification-card {
+  align-items: flex-start;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tenant-dashboard .notification-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 30px rgba(15, 23, 42, 0.08);
+}
+
+.tenant-dashboard .notification-card.eviction {
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  background: linear-gradient(135deg, rgba(254, 226, 226, 0.6), rgba(254, 242, 242, 0.9));
+}
+
+.tenant-dashboard .notification-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tenant-dashboard .notification-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tenant-dashboard .type-badge {
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.tenant-dashboard .type-badge.general {
+  background: rgba(59, 130, 246, 0.12);
+  color: #1d4ed8;
+}
+
+.tenant-dashboard .type-badge.eviction {
+  background: rgba(239, 68, 68, 0.9);
+  color: #fff;
+}
+
+.tenant-dashboard .type-badge.move_out {
+  background: rgba(234, 179, 8, 0.18);
+  color: #92400e;
+}
+
+.tenant-dashboard .notification-actions {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  width: 100%;
+}
+
+.tenant-dashboard .notification-content .property {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.tenant-dashboard .notification-content .description {
+  color: var(--muted);
+}
+
+.notifications-section textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 8px 10px;
+  resize: vertical;
+  background: var(--surface-muted);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .rental-info {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .application-item,
+  .issue-item,
+  .eviction-card,
+  .tenant-dashboard .notification-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .issue-details {
+    align-items: flex-start;
+  }
+
+  .section-header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+}

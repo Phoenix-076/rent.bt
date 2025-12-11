@@ -1,0 +1,87 @@
+.auth-container {
+  min-height: calc(100vh - 80px);
+  display: grid;
+  place-items: center;
+  padding: 32px 18px 48px;
+  background: radial-gradient(circle at 20% 20%, rgba(37, 99, 235, 0.1), transparent 30%),
+    radial-gradient(circle at 80% 0%, rgba(16, 185, 129, 0.1), transparent 28%),
+    var(--bg);
+}
+
+.auth-form {
+  width: min(460px, 100%);
+  padding: 32px;
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.auth-form h2 {
+  text-align: center;
+  margin: 0 0 10px 0;
+  font-size: 1.6rem;
+  letter-spacing: -0.01em;
+}
+
+.auth-subtitle {
+  text-align: center;
+  margin: 0 0 22px 0;
+  color: var(--muted);
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-muted);
+  color: var(--text);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+  background: #fff;
+}
+
+.btn {
+  width: 100%;
+}
+
+.error-message {
+  background: rgba(239, 68, 68, 0.12);
+  color: #b91c1c;
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.auth-form p {
+  text-align: center;
+  margin-top: 14px;
+  color: var(--muted);
+}
+
+.auth-form a {
+  color: var(--primary);
+  font-weight: 700;
+}

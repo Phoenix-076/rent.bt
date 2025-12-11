@@ -1,0 +1,153 @@
+.home-page {
+  min-height: 100vh;
+}
+
+.hero {
+  background: linear-gradient(130deg, #0f172a, #0b66e4 45%, #0cc4e8);
+  color: #fff;
+  padding: 80px 18px;
+  text-align: left;
+}
+
+.hero-content {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: grid;
+  gap: 20px;
+}
+
+.hero-content h1 {
+  font-size: clamp(2.4rem, 3vw + 1rem, 3.4rem);
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.hero-content p {
+  font-size: 1.15rem;
+  margin: 0 0 16px 0;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 720px;
+}
+
+.hero-highlight {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #c7e5ff;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-large {
+  padding: 14px 20px;
+  font-size: 1.05rem;
+  border-radius: 14px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.btn-outline-light {
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.btn-outline-light:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.features {
+  max-width: 1200px;
+  margin: -40px auto 64px auto;
+  padding: 0 18px;
+  position: relative;
+}
+
+.features h2 {
+  text-align: center;
+  color: var(--text);
+  font-size: 2rem;
+  margin: 32px 0;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.feature {
+  background: var(--surface);
+  padding: 22px;
+  border-radius: 16px;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: var(--shadow);
+  text-align: left;
+}
+
+.feature-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: rgba(37, 99, 235, 0.12);
+  display: grid;
+  place-items: center;
+  color: var(--primary);
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.feature h3 {
+  margin: 8px 0 10px 0;
+  font-size: 1.2rem;
+  color: var(--text);
+}
+
+.feature ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: var(--muted);
+}
+
+.feature li {
+  padding: 8px 0;
+  border-bottom: 1px dashed rgba(226, 232, 240, 0.8);
+}
+
+.feature li:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    text-align: center;
+  }
+
+  .hero-content {
+    justify-items: center;
+  }
+
+  .hero-content p {
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .btn-large {
+    width: 100%;
+    justify-content: center;
+  }
+}

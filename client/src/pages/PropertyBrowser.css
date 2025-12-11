@@ -1,0 +1,143 @@
+.property-browser {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 18px 48px;
+}
+
+.property-browser h2 {
+  text-align: center;
+  color: var(--text);
+  margin-bottom: 18px;
+  font-size: 2rem;
+}
+
+.filters-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  background-color: var(--surface);
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 24px;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: var(--shadow);
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-group label {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.filter-group input,
+.filter-group select {
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-muted);
+  color: var(--text);
+}
+
+.btn-search {
+  background: linear-gradient(135deg, var(--primary), #22c1e7);
+  color: #fff;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  align-self: flex-end;
+  font-weight: 700;
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.25);
+}
+
+.properties-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.property-card {
+  background: var(--surface);
+  border-radius: 16px;
+  padding: 18px;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.property-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+}
+
+.property-type {
+  display: inline-block;
+  background-color: rgba(37, 99, 235, 0.12);
+  color: var(--primary-strong);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.property-card h3 {
+  color: var(--text);
+  margin: 10px 0 6px 0;
+}
+
+.address {
+  color: var(--muted);
+  margin: 0 0 6px 0;
+}
+
+.price {
+  color: var(--primary-strong);
+  font-size: 1.15rem;
+  margin: 8px 0;
+  font-weight: 800;
+}
+
+.property-details {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+  flex-wrap: wrap;
+}
+
+.owner {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin: 8px 0 0 0;
+}
+
+.btn-view {
+  display: block;
+  background-color: #0f172a;
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  margin-top: 12px;
+  font-weight: 700;
+}
+
+.loading,
+.error,
+.no-results {
+  text-align: center;
+  padding: 32px;
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+.error {
+  color: var(--danger);
+}
